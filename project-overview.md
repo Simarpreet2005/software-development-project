@@ -14,3 +14,5 @@ Asana is used to manage tasks, deadlines, and project progress.
 
 ## Version Control
 GitHub is used to store project files and track changes.
+
+Project documentation is maintained using GitHub version control.
